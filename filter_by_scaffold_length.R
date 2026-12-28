@@ -37,7 +37,7 @@ sprintf("Number of scaffolds: %s", length(scaffold_lengths_df$lengths))
 sprintf("IQR: %s", IQR(scaffold_lengths_df$lengths))
 sprintf("SD: %s", sd(scaffold_lengths_df$lengths))
 
-ggsave("scaffold_lengths_plot.pdf", path = "../plots", plot=scaffold_lengths_histogram, device = "pdf", dpi = 300)
+ggsave("scaffold_lengths_plot.png", path = "../plots", plot=scaffold_lengths_histogram, device = "png", dpi = 300)
 
 # Variable sites per scaffold
 disk_cache <- cache_disk(dir = "/space/s1/eccortes/frogs/r_cache")
@@ -65,7 +65,7 @@ print("Created variable sites histogram")
 print(scaffold_counts)
 print(summary(scaffold_counts$variable_sites))
 
-ggsave("variable_per_scaffold_plot.pdf", path = "../plots", plot=var_sites_dot, device = "pdf", dpi = 300)
+ggsave("variable_per_scaffold_plot.png", path = "../plots", plot=var_sites_dot, device = "png", dpi = 300)
        
 
 
